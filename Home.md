@@ -12,10 +12,17 @@ The Mechanic Shop Customer Relationship Management (CRM) System is a comprehensi
 ## Getting Started
 To get started with the Mechanic Shop CRM System, you'll need to have Java and Maven installed on your system. Follow these steps to set up the project:
 **1. Clone the repository:**
+
 `git clone https://github.com/dystein/mechanic-crm`
+
 **2. Navigate to the Project Directory**
+
 `cd mechanicshop-crm`
+
 **3. Build the Project with Maven**
+
 `mvn clean install`
+
 **4. Run the Application**
+
 `mvn spring-boot:run`
